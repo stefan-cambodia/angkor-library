@@ -12,6 +12,7 @@ Documents behind the 3D models of the temples of Angkor, to browse here. Picture
 | Collection | Documents | Licence |
 |---|---|---|
 | [EFEO photographs, Angkor Wat sculptures](collections/efeo_photos_vat_corpus/README.md) | 15 | CC-BY-4.0 |
+| [EFEO photographs, Cambodia](collections/efeo_photos_fonds_cambodge/README.md) | 367 | CC-BY-4.0 |
 | [Aerial photographs of 1952 (SHD)](collections/shd_photos_aeriennes_angkor/README.md) | 4 | CC-BY-NC-SA-4.0 |
 | [Maps of Indochina, Siem Reap](collections/cartes_indochine_angkor/README.md) | 9 | CC-BY-NC-SA-4.0 |
 | [Old maps of Cambodia](collections/cartes_anciennes_du_cambodge/README.md) | 63 | CC-BY-4.0 |

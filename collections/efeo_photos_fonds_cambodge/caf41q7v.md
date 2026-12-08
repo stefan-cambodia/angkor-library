@@ -1,0 +1,14 @@
+# Document officiel de la Maison royale du Cambodge
+
+[Library](../../README.md)
+
+1900 · licence **CC-BY-4.0** · [record and originals on NAKALA](https://nakala.fr/10.34847/nkl.caf41q7v)
+
+[EFEO photographs, Cambodia](../../collections/efeo_photos_fonds_cambodge/README.md)
+
+Document manuscrit
+
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/efeo_photos_fonds_cambodge/caf41q7v/view/001_00004.jpg"><img src="../../img/efeo_photos_fonds_cambodge/caf41q7v/thumb/001_00004.jpg" width="220" alt="1"></a><br>1</td></tr>
+</table>
