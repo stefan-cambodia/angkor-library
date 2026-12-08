@@ -1,0 +1,9 @@
+# Pr. Sralao
+
+[Library](../README.md)
+
+École française d'Extrême-Orient (EFEO), fonds of the Conservation d'Angkor, published on NAKALA under CC-BY-4.0. Reduced copies; *original* downloads the full scan from NAKALA.
+
+<table>
+<tr><td valign="top" width="25%"><a href="../img/plans/view/24607o42.jpg"><img src="../img/plans/thumb/24607o42.jpg" width="220" alt="24607o42"></a><br><b>No. 3237 · 1/20 · 24607o42</b><br>Pr. Sralao - Porche avant et avant-corps centraux (Coupe).<br><a href="https://api.nakala.fr/data/10.34847/nkl.24607o42/52f79ccbd9318d46ff89484f853a775a50ef982f">original</a> · <a href="https://nakala.fr/10.34847/nkl.24607o42">record</a></td><td valign="top" width="25%"><a href="../img/plans/view/aff5b99a.jpg"><img src="../img/plans/thumb/aff5b99a.jpg" width="220" alt="aff5b99a"></a><br><b>No. 3238 · 1/50 · aff5b99a</b><br>Pr. Sralao - Porche et avant-corps centraux (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.aff5b99a/fe7ee2504e2ad4c499ea6e8984e74af93c771323">original</a> · <a href="https://nakala.fr/10.34847/nkl.aff5b99a">record</a></td><td valign="top" width="25%"><a href="../img/plans/view/b9f1r9jy.jpg"><img src="../img/plans/thumb/b9f1r9jy.jpg" width="220" alt="b9f1r9jy"></a><br><b>No. 3278 · 1/50 · b9f1r9jy</b><br>Pr. Sralao - Tour centrale avant-corps et porche (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.b9f1r9jy/199ded3f56be03f7bf99b76b0f2e1c9c1fb4cd06">original</a> · <a href="https://nakala.fr/10.34847/nkl.b9f1r9jy">record</a></td><td valign="top" width="25%"><a href="../img/plans/view/fde1vs54.jpg"><img src="../img/plans/thumb/fde1vs54.jpg" width="220" alt="fde1vs54"></a><br><b>No. 171 · 1/2 · fde1vs54</b><br>Pr. Sralao - colonnette (Élévation Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.fde1vs54/8dc38c5b035a47c7c66311f3c4c620ceef215076">original</a> · <a href="https://nakala.fr/10.34847/nkl.fde1vs54">record</a></td></tr>
+</table>

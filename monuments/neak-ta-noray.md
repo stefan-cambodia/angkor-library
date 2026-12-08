@@ -1,0 +1,9 @@
+# Neak Ta Noray
+
+[Library](../README.md)
+
+École française d'Extrême-Orient (EFEO), fonds of the Conservation d'Angkor, published on NAKALA under CC-BY-4.0. Reduced copies; *original* downloads the full scan from NAKALA.
+
+<table>
+<tr><td valign="top" width="25%"><a href="../img/plans/view/aba0ce3h.jpg"><img src="../img/plans/thumb/aba0ce3h.jpg" width="220" alt="aba0ce3h"></a><br><b>No. 983 · Inconnue · aba0ce3h</b><br>Neak Ta Noray - corps masculin vue de dos (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.aba0ce3h/3f06bfb0470c040d2d723e61a174bb1c4352b064">original</a> · <a href="https://nakala.fr/10.34847/nkl.aba0ce3h">record</a></td><td valign="top" width="25%"><a href="../img/plans/view/defeni2b.jpg"><img src="../img/plans/thumb/defeni2b.jpg" width="220" alt="defeni2b"></a><br><b>No. 989 · Inconnue · defeni2b</b><br>Neak Ta Noray - corps masculin vue de dos (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.defeni2b/f6aa7e5f0965a7cd143e799438c65e1c987a27b6">original</a> · <a href="https://nakala.fr/10.34847/nkl.defeni2b">record</a></td><td valign="top" width="25%"><a href="../img/plans/view/e82cv4qx.jpg"><img src="../img/plans/thumb/e82cv4qx.jpg" width="220" alt="e82cv4qx"></a><br><b>No. 230 · Inconnue · e82cv4qx</b><br>Neak Ta Noray - corps masculin (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.e82cv4qx/4d8c8a3b5a2aac84262328eab1804d62deb99744">original</a> · <a href="https://nakala.fr/10.34847/nkl.e82cv4qx">record</a></td><td valign="top" width="25%"><a href="../img/plans/view/a7fc777h.jpg"><img src="../img/plans/thumb/a7fc777h.jpg" width="220" alt="a7fc777h"></a><br><b>No. 234 · Inconnue · a7fc777h</b><br>Neak Ta Noray - corps masculin vue de dos (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.a7fc777h/25ae25f2b6d34a77d32090142fdf3844f838d604">original</a> · <a href="https://nakala.fr/10.34847/nkl.a7fc777h">record</a></td></tr>
+</table>

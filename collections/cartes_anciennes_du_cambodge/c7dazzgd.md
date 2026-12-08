@@ -1,0 +1,14 @@
+# Province de Promtep
+
+[Library](../../README.md)
+
+1897 · licence **CC-BY-4.0** · [record and originals on NAKALA](https://nakala.fr/10.34847/nkl.c7dazzgd)
+
+[Old maps of Cambodia](../../collections/cartes_anciennes_du_cambodge/README.md)
+
+
+
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/cartes_anciennes_du_cambodge/c7dazzgd/view/plan_cambodge_40_0001.jpg"><img src="../../img/cartes_anciennes_du_cambodge/c7dazzgd/thumb/plan_cambodge_40_0001.jpg" width="220" alt="1"></a><br>1</td></tr>
+</table>

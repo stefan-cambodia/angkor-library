@@ -1,0 +1,9 @@
+# Prah Pithu T
+
+[Library](../README.md)
+
+École française d'Extrême-Orient (EFEO), fonds of the Conservation d'Angkor, published on NAKALA under CC-BY-4.0. Reduced copies; *original* downloads the full scan from NAKALA.
+
+<table>
+<tr><td valign="top" width="25%"><a href="../img/plans/view/c1e22e15.jpg"><img src="../img/plans/thumb/c1e22e15.jpg" width="220" alt="c1e22e15"></a><br><b>No. 687 · 1/50 · c1e22e15</b><br>Prah Pithu T - coupe d&#x27;ensemble EO (Coupe).<br><a href="https://api.nakala.fr/data/10.34847/nkl.c1e22e15/af647f5727f06bff20cbfa49fe0e6990c9c407ae">original</a> · <a href="https://nakala.fr/10.34847/nkl.c1e22e15">record</a></td><td valign="top" width="25%"><a href="../img/plans/view/bbbfusy5.jpg"><img src="../img/plans/thumb/bbbfusy5.jpg" width="220" alt="bbbfusy5"></a><br><b>No. 655 · 1/50 · bbbfusy5</b><br>Prah Pithu T - face N (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.bbbfusy5/1bcd9b32a2cdc15cc2337dad184a9faea59d9547">original</a> · <a href="https://nakala.fr/10.34847/nkl.bbbfusy5">record</a></td></tr>
+</table>

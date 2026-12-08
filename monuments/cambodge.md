@@ -1,0 +1,9 @@
+# Cambodge
+
+[Library](../README.md)
+
+École française d'Extrême-Orient (EFEO), fonds of the Conservation d'Angkor, published on NAKALA under CC-BY-4.0. Reduced copies; *original* downloads the full scan from NAKALA.
+
+<table>
+<tr><td valign="top" width="25%"><a href="../img/plans/view/72c6o110.jpg"><img src="../img/plans/thumb/72c6o110.jpg" width="220" alt="72c6o110"></a><br><b>No. 3205 · Inconnue · 72c6o110</b><br>Cambodge - Carte archéologique (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.72c6o110/46a61b54bab066d6bc0a4ae1ee6beadd3f3baf68">original</a> · <a href="https://nakala.fr/10.34847/nkl.72c6o110">record</a></td><td valign="top" width="25%"><a href="../img/plans/view/32ec2yc9.jpg"><img src="../img/plans/thumb/32ec2yc9.jpg" width="220" alt="32ec2yc9"></a><br><b>No. 3286 · 1/750000 · 32ec2yc9</b><br>Cambodge - Carte des monuments du Cambodge par LL (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.32ec2yc9/b97f17cc08953205db4b4d1417b497d08632964f">original</a> · <a href="https://nakala.fr/10.34847/nkl.32ec2yc9">record</a></td><td valign="top" width="25%"><a href="../img/plans/view/5ac4l4pt.jpg"><img src="../img/plans/thumb/5ac4l4pt.jpg" width="220" alt="5ac4l4pt"></a><br><b>No. 2717 · 1/1000000 · 5ac4l4pt</b><br>Cambodge - plan (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.5ac4l4pt/5dc6e510c9b2799bcc5eb60bc283bfe915d4207e">original</a> · <a href="https://nakala.fr/10.34847/nkl.5ac4l4pt">record</a></td><td valign="top" width="25%"><a href="../img/plans/view/67637aar.jpg"><img src="../img/plans/thumb/67637aar.jpg" width="220" alt="67637aar"></a><br><b>No. 871 · 1/1000000 · 67637aar</b><br>Cambodge - zone O: carte géomorphologique (J.Gubler) (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.67637aar/8e26298d0422e72fb284f8305861bf14cd01a265">original</a> · <a href="https://nakala.fr/10.34847/nkl.67637aar">record</a></td></tr>
+</table>

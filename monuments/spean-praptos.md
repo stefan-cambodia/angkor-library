@@ -1,0 +1,9 @@
+# Spean Praptos
+
+[Library](../README.md)
+
+École française d'Extrême-Orient (EFEO), fonds of the Conservation d'Angkor, published on NAKALA under CC-BY-4.0. Reduced copies; *original* downloads the full scan from NAKALA.
+
+<table>
+<tr><td valign="top" width="25%"><a href="../img/plans/view/f19f9z4a.jpg"><img src="../img/plans/thumb/f19f9z4a.jpg" width="220" alt="f19f9z4a"></a><br><b>No. 854 · 1/20 · f19f9z4a</b><br>Spean Praptos - coupe et plan berge (Coupe Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.f19f9z4a/50a24bd46e59bbcd2cdbfbc1669cf8fbc5fd6735">original</a> · <a href="https://nakala.fr/10.34847/nkl.f19f9z4a">record</a></td><td valign="top" width="25%"><a href="../img/plans/view/f3cdqjh9.jpg"><img src="../img/plans/thumb/f3cdqjh9.jpg" width="220" alt="f3cdqjh9"></a><br><b>No. 856 · 1/20 · f3cdqjh9</b><br>Spean Praptos - culée E coté N: coupe sur le pont et départ emmarchements (Coupe).<br><a href="https://api.nakala.fr/data/10.34847/nkl.f3cdqjh9/7d0bfadf05f25226674dee538b426be3bb98f2df">original</a> · <a href="https://nakala.fr/10.34847/nkl.f3cdqjh9">record</a></td><td valign="top" width="25%"><a href="../img/plans/view/646ac1x0.jpg"><img src="../img/plans/thumb/646ac1x0.jpg" width="220" alt="646ac1x0"></a><br><b>No. 855 · 1/20 · 646ac1x0</b><br>Spean Praptos - extrémité E: face N (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.646ac1x0/b8721323ff581c8ed3b7417985feaf04703ee0c2">original</a> · <a href="https://nakala.fr/10.34847/nkl.646ac1x0">record</a></td><td valign="top" width="25%"><a href="../img/plans/view/fe73ewkl.jpg"><img src="../img/plans/thumb/fe73ewkl.jpg" width="220" alt="fe73ewkl"></a><br><b>No. 857 · 1/20 · fe73ewkl</b><br>Spean Praptos - extrémité O: face N (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.fe73ewkl/709f0ffba124e6e49016541d1d1e87afab5778c3">original</a> · <a href="https://nakala.fr/10.34847/nkl.fe73ewkl">record</a></td></tr>
+</table>
