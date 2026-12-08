@@ -5,7 +5,7 @@ Documents behind the 3D models of the temples of Angkor, to browse here. Picture
 ## EFEO survey drawings
 
 - [**By temple of the game**](temples/README.md): the drawings each model names (47 temples)
-- [**All 2621 drawings, by monument**](monuments/README.md)
+- [**All 2622 drawings, by monument**](monuments/README.md)
 
 ## Other collections
 

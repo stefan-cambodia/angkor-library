@@ -2,7 +2,7 @@
 
 [Library](../README.md)
 
-Grouped by the words the catalogue's title opens with; its spellings vary (Ak Yum, Aak Yom).
+Grouped by the words the catalogue's title opens with; its spellings vary (Ak Yum, Aak Yom). Marked *second collection*: one drawing that only the EFEO's second plans collection on NAKALA ([Plans 2](https://nakala.fr/collection/10.34847/nkl.1fceo2bo)) holds; the rest of it repeats the first.
 
 | Monument | Drawings |
 |---|---|
@@ -274,7 +274,7 @@ Grouped by the words the catalogue's title opens with; its spellings vary (Ak Yu
 | [Vat Baset](vat-baset.md) | 1 |
 | [Vat Chumpouvean](vat-chumpouvean.md) | 5 |
 | [Vat Damnak](vat-damnak.md) | 1 |
-| [Vat Ek](vat-ek.md) | 33 |
+| [Vat Ek](vat-ek.md) | 34 |
 | [Vat Nokor](vat-nokor.md) | 4 |
 | [Vat Nokov](vat-nokov.md) | 1 |
 | [Vat Phu](vat-phu.md) | 12 |
