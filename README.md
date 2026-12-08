@@ -16,6 +16,11 @@ Documents behind the 3D models of the temples of Angkor, to browse here. Picture
 | [Maps of Indochina, Siem Reap](collections/cartes_indochine_angkor/README.md) | 9 | CC-BY-NC-SA-4.0 |
 | [Old maps of Cambodia](collections/cartes_anciennes_du_cambodge/README.md) | 63 | CC-BY-4.0 |
 
+Two collections, thousands of pages each, are libraries of their own:
+
+- [**EFEO excavation journals**](https://github.com/stefan-cambodia/angkor-library-journals)
+- [**EFEO reports of the Conservation**](https://github.com/stefan-cambodia/angkor-library-reports)
+
 ## Licences
 
 The pictures keep the licence of their records, given above and on each page; they are reduced in size, not otherwise changed. Drawings and journals: © École française d'Extrême-Orient, CC BY 4.0. Collections marked **NC** may not be used commercially, and **SA** copies must be shared alike.
