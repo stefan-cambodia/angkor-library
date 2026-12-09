@@ -4,8 +4,8 @@ Documents behind the 3D models of the temples of Angkor, to browse here. Picture
 
 ## EFEO survey drawings
 
-- [**By temple of the game**](temples/README.md): the drawings each model names (47 temples)
-- [**All 2622 drawings, by monument**](monuments/README.md)
+- [**By temple of the game**](temples/README.md)<br>The drawings each 3D model names, for 47 temples
+- [**All 2622 drawings, by monument**](monuments/README.md)<br>Every survey drawing of the Conservation d'Angkor on NAKALA
 
 ## Other collections
 
@@ -19,8 +19,8 @@ Documents behind the 3D models of the temples of Angkor, to browse here. Picture
 
 Two collections, thousands of pages each, are libraries of their own:
 
-- [**EFEO excavation journals**](https://github.com/stefan-cambodia/angkor-library-journals)
-- [**EFEO reports of the Conservation**](https://github.com/stefan-cambodia/angkor-library-reports)
+- [**EFEO excavation journals**](https://github.com/stefan-cambodia/angkor-library-journals)<br>Page by page, each document linked to its record on NAKALA
+- [**EFEO reports of the Conservation**](https://github.com/stefan-cambodia/angkor-library-reports)<br>Page by page, each document linked to its record on NAKALA
 
 ## Licences
 
