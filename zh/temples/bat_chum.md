@@ -1,0 +1,9 @@
+# Bat Chum：模型所引用的图纸
+
+[图书馆](../../zh/README.md)
+
+法国远东学院（EFEO），吴哥保护处（Conservation d'Angkor）档案，以 CC-BY-4.0 许可发布于 NAKALA。此处为缩小副本；“*原件*”链接从 NAKALA 下载完整扫描件。
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/3e1czz03.jpg"><img src="../../img/plans/thumb/3e1czz03.jpg" width="220" alt="3e1czz03"></a><br><b>第 1816 号 · 1/40 · 3e1czz03</b><br>Bat Chum - tour N (Coupe Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.3e1czz03/88f6aafc5ba9fa4a0976e5cd2442c553449e1922">原件</a> · <a href="https://nakala.fr/10.34847/nkl.3e1czz03">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/e73b0zqz.jpg"><img src="../../img/plans/thumb/e73b0zqz.jpg" width="220" alt="e73b0zqz"></a><br><b>第 1817 号 · 1/40 · e73b0zqz</b><br>Bat Chum - tour centrale (Coupe Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.e73b0zqz/67b034c5d9cf8c39279bf9e54516d0a4b3c4a54f">原件</a> · <a href="https://nakala.fr/10.34847/nkl.e73b0zqz">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/335cq71d.jpg"><img src="../../img/plans/thumb/335cq71d.jpg" width="220" alt="335cq71d"></a><br><b>第 1818 号 · 1/100 · 335cq71d</b><br>Bat Chum - perron central E (Coupe Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.335cq71d/98b5a9593f41bc7349242490723bd9e3f78f9d1e">原件</a> · <a href="https://nakala.fr/10.34847/nkl.335cq71d">记录</a><br><sub>Bat Chum 536, detail du perron central est, coupe A-B, rapport mai 1952 (CA/P 1131)</sub></td><td valign="top" width="25%"><a href="../../img/plans/view/56de1846.jpg"><img src="../../img/plans/thumb/56de1846.jpg" width="220" alt="56de1846"></a><br><b>第 1819 号 · 1/100 · 56de1846</b><br>Bat Chum - plan d&#x27;ensemble (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.56de1846/27ddb5cc3ebfd436f688f4049a79974b9cf8d4d2">原件</a> · <a href="https://nakala.fr/10.34847/nkl.56de1846">记录</a><br><sub>Bat Chum 536, plan, rapport mai 1952 (CA/P 1130)</sub></td></tr>
+</table>

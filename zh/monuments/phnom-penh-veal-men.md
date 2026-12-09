@@ -1,0 +1,9 @@
+# Phnom Penh Veal Men
+
+[图书馆](../../zh/README.md)
+
+法国远东学院（EFEO），吴哥保护处（Conservation d'Angkor）档案，以 CC-BY-4.0 许可发布于 NAKALA。此处为缩小副本；“*原件*”链接从 NAKALA 下载完整扫描件。
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/4298r3h2.jpg"><img src="../../img/plans/thumb/4298r3h2.jpg" width="220" alt="4298r3h2"></a><br><b>第 1720 号 · 1/50 · 4298r3h2</b><br>Phnom Penh Veal Men - Men élevé en mars 1970 (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.4298r3h2/61337bbcce7e6c9b889ea323b5960e7fb75423f2">原件</a> · <a href="https://nakala.fr/10.34847/nkl.4298r3h2">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/497al015.jpg"><img src="../../img/plans/thumb/497al015.jpg" width="220" alt="497al015"></a><br><b>第 1720 号 · 1/50 · 497al015</b><br>Phnom Penh Veal Men - Men élevé en mars 1970 (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.497al015/d74c15236156c85956599c146f76c380a5a00315">原件</a> · <a href="https://nakala.fr/10.34847/nkl.497al015">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/b985f645.jpg"><img src="../../img/plans/thumb/b985f645.jpg" width="220" alt="b985f645"></a><br><b>第 1721 号 · 1/50 · b985f645</b><br>Phnom Penh Veal Men - Men élevé en mars 1970 (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.b985f645/3eae22150f52a2dad83b7dfab9146f696c9fbd01">原件</a> · <a href="https://nakala.fr/10.34847/nkl.b985f645">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/1620n5u1.jpg"><img src="../../img/plans/thumb/1620n5u1.jpg" width="220" alt="1620n5u1"></a><br><b>第 1721 号 · 1/50 · 1620n5u1</b><br>Phnom Penh Veal Men - Men élevé en mars 1970 (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.1620n5u1/0fbc7b349e8dd0d9f1bd3cf41c2f6942677474cd">原件</a> · <a href="https://nakala.fr/10.34847/nkl.1620n5u1">记录</a></td></tr>
+</table>

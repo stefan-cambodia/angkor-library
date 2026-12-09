@@ -1,0 +1,9 @@
+# Thma Bay Kaek 493
+
+[图书馆](../../zh/README.md)
+
+法国远东学院（EFEO），吴哥保护处（Conservation d'Angkor）档案，以 CC-BY-4.0 许可发布于 NAKALA。此处为缩小副本；“*原件*”链接从 NAKALA 下载完整扫描件。
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/837eku2e.jpg"><img src="../../img/plans/thumb/837eku2e.jpg" width="220" alt="837eku2e"></a><br><b>第 3258 号 · 1/50 · 837eku2e</b><br>Thma Bay Kaek 493 - Plan (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.837eku2e/c02382819701cbbdbf6df5668b64adc9a0879745">原件</a> · <a href="https://nakala.fr/10.34847/nkl.837eku2e">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/84b8a1th.jpg"><img src="../../img/plans/thumb/84b8a1th.jpg" width="220" alt="84b8a1th"></a><br><b>第 2186B 号 · 1/1 · 84b8a1th</b><br>Thma Bay Kaek 493 - feuille d&#x27;or gravée d&#x27;un taureau (Détails).<br><a href="https://api.nakala.fr/data/10.34847/nkl.84b8a1th/36eda1da5a298ff57b1e7fee4d9bf904df4c4795">原件</a> · <a href="https://nakala.fr/10.34847/nkl.84b8a1th">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/cb23z5m6.jpg"><img src="../../img/plans/thumb/cb23z5m6.jpg" width="220" alt="cb23z5m6"></a><br><b>第 2186D 号 · 1/10 · cb23z5m6</b><br>Thma Bay Kaek 493 - linga central et pierres à dépôts (Coupe).<br><a href="https://api.nakala.fr/data/10.34847/nkl.cb23z5m6/cd0b4e39ce4a622cd932865f6d95fcd2695a6224">原件</a> · <a href="https://nakala.fr/10.34847/nkl.cb23z5m6">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/bbb9j32j.jpg"><img src="../../img/plans/thumb/bbb9j32j.jpg" width="220" alt="bbb9j32j"></a><br><b>第 2185 号 · 1/50 · bbb9j32j</b><br>Thma Bay Kaek 493 - plan et coupe (Coupe Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.bbb9j32j/d3ed5302a6c1ecd23aaf0138ede7f261ca2386c8">原件</a> · <a href="https://nakala.fr/10.34847/nkl.bbb9j32j">记录</a></td></tr>
+</table>

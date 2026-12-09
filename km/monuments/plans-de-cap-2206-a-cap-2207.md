@@ -1,0 +1,9 @@
+# Plans de CAP.2206 à CAP.2207
+
+[បណ្ណាល័យ](../../km/README.md)
+
+សាលាបារាំងចុងបូព៌ា (EFEO) បណ្តុំឯកសាររបស់ Conservation d'Angkor ផ្សាយនៅលើ NAKALA ក្រោមអាជ្ញាប័ណ្ណ CC-BY-4.0។ នេះជាច្បាប់ចម្លងបង្រួម។ តំណ *ច្បាប់ដើម* ទាញយករូបស្កេនពេញលេញពី NAKALA។
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/d51377k6.jpg"><img src="../../img/plans/thumb/d51377k6.jpg" width="220" alt="d51377k6"></a><br><b>លេខ 2206 · 1/100 · d51377k6</b><br>Plans de CAP.2206 à CAP.2207<br><a href="https://api.nakala.fr/data/10.34847/nkl.d51377k6/24253968817b9bdddb8dba941ab2856ebe54065e">ច្បាប់ដើម</a> · <a href="https://nakala.fr/10.34847/nkl.d51377k6">កំណត់ត្រា</a></td></tr>
+</table>

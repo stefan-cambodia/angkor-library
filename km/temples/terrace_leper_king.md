@@ -1,0 +1,9 @@
+# ព្រះលានស្តេចគម្លង់៖ គំនូរដែលម៉ូដែលយោង
+
+[បណ្ណាល័យ](../../km/README.md)
+
+សាលាបារាំងចុងបូព៌ា (EFEO) បណ្តុំឯកសាររបស់ Conservation d'Angkor ផ្សាយនៅលើ NAKALA ក្រោមអាជ្ញាប័ណ្ណ CC-BY-4.0។ នេះជាច្បាប់ចម្លងបង្រួម។ តំណ *ច្បាប់ដើម* ទាញយករូបស្កេនពេញលេញពី NAKALA។
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/4e7fnw4a.jpg"><img src="../../img/plans/thumb/4e7fnw4a.jpg" width="220" alt="4e7fnw4a"></a><br><b>លេខ 622 · 1/50 · 4e7fnw4a</b><br>Terrasse du Roi Lépreux - coupe (Coupe).<br><a href="https://api.nakala.fr/data/10.34847/nkl.4e7fnw4a/ea736e995b7ef5a176ed3487a044137d756e95cc">ច្បាប់ដើម</a> · <a href="https://nakala.fr/10.34847/nkl.4e7fnw4a">កំណត់ត្រា</a><br><sub>Terrasse du Roi Lepreux, coupe, 1/50, 9.6.1962 (CA/P 1.344)</sub></td><td valign="top" width="25%"><a href="../../img/plans/view/094al7o6.jpg"><img src="../../img/plans/thumb/094al7o6.jpg" width="220" alt="094al7o6"></a><br><b>លេខ 623 · 1/100 · 094al7o6</b><br>Terrasse du Roi Lépreux - plans aux niveaux haut et bas (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.094al7o6/91d9482e7e5f082ca70b6d844d799d1065254e7b">ច្បាប់ដើម</a> · <a href="https://nakala.fr/10.34847/nkl.094al7o6">កំណត់ត្រា</a><br><sub>Terrasse du Roi Lepreux, plan (niveaux C.D et A.B), 1/100, 8.6.1962 (CA/P 1.343)</sub></td><td valign="top" width="25%"><a href="../../img/plans/view/3eb45k89.jpg"><img src="../../img/plans/thumb/3eb45k89.jpg" width="220" alt="3eb45k89"></a><br><b>លេខ 634 · 1/100 · 3eb45k89</b><br>Terrasse du Roi Lépreux - plan d&#x27;ensemble (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.3eb45k89/0a727f46240052d71438d6001da671468ec9a64f">ច្បាប់ដើម</a> · <a href="https://nakala.fr/10.34847/nkl.3eb45k89">កំណត់ត្រា</a><br><sub>Terrasse du Roi Lepreux, plan d&#x27;ensemble, 1/100, 24.1.1970 (CA/P 2619)</sub></td></tr>
+</table>

@@ -1,0 +1,9 @@
+# Prasat Chrung Sud Est
+
+[Bibliothèque](../../fr/README.md)
+
+École française d'Extrême-Orient (EFEO), fonds de la Conservation d'Angkor, publié sur NAKALA sous CC-BY-4.0. Copies réduites ; *original* télécharge le scan complet depuis NAKALA.
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/984fgi34.jpg"><img src="../../img/plans/thumb/984fgi34.jpg" width="220" alt="984fgi34"></a><br><b>N° 711 · 1/50 · 984fgi34</b><br>Prasat Chrung Sud Est - G I/O: face O (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.984fgi34/ff387500fe31f0be20661523c299066871877f1e">original</a> · <a href="https://nakala.fr/10.34847/nkl.984fgi34">notice</a></td><td valign="top" width="25%"><a href="../../img/plans/view/4da58x4f.jpg"><img src="../../img/plans/thumb/4da58x4f.jpg" width="220" alt="4da58x4f"></a><br><b>N° 713 · 1/50 · 4da58x4f</b><br>Prasat Chrung Sud Est - coupe EO (Coupe).<br><a href="https://api.nakala.fr/data/10.34847/nkl.4da58x4f/4ee6b91b4cdf597e5d2d8704d5a38dce3d912af8">original</a> · <a href="https://nakala.fr/10.34847/nkl.4da58x4f">notice</a></td><td valign="top" width="25%"><a href="../../img/plans/view/fa6eu32q.jpg"><img src="../../img/plans/thumb/fa6eu32q.jpg" width="220" alt="fa6eu32q"></a><br><b>N° 710 · 1/50 · fa6eu32q</b><br>Prasat Chrung Sud Est - coupe NS (Coupe).<br><a href="https://api.nakala.fr/data/10.34847/nkl.fa6eu32q/061c39a2d6c2d397a19967cdaa1f13914f4f59fd">original</a> · <a href="https://nakala.fr/10.34847/nkl.fa6eu32q">notice</a></td><td valign="top" width="25%"><a href="../../img/plans/view/bc5dfa46.jpg"><img src="../../img/plans/thumb/bc5dfa46.jpg" width="220" alt="bc5dfa46"></a><br><b>N° 712 · 1/50 · bc5dfa46</b><br>Prasat Chrung Sud Est - face N (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.bc5dfa46/99496caf750e8feed59f88dbbcc671e59f9380e5">original</a> · <a href="https://nakala.fr/10.34847/nkl.bc5dfa46">notice</a></td></tr>
+</table>

@@ -7,6 +7,8 @@ Documents behind the 3D models of the temples of Angkor, to browse here. Picture
 - [**By temple of the game**](temples/README.md)<br>The drawings each 3D model names, for 47 temples
 - [**All 2622 drawings, by monument**](monuments/README.md)<br>Every survey drawing of the Conservation d'Angkor on NAKALA
 
+<a id="collections"></a>
+
 ## Other collections
 
 | Collection | Documents | Licence |
@@ -27,3 +29,5 @@ Two collections, thousands of pages each, are libraries of their own:
 The pictures keep the licence of their records, given above and on each page; they are reduced in size, not otherwise changed. Drawings and journals: © École française d'Extrême-Orient, CC BY 4.0. Collections marked **NC** may not be used commercially, and **SA** copies must be shared alike.
 
 Generated from the 3D project's sources by `tools/publish_library.py`.
+
+Languages: **English** · [Français](fr/README.md) · [ខ្មែរ](km/README.md) · [Русский](ru/README.md) · [中文](zh/README.md)

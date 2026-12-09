@@ -1,0 +1,9 @@
+# Prasat Prei 525
+
+[图书馆](../../zh/README.md)
+
+法国远东学院（EFEO），吴哥保护处（Conservation d'Angkor）档案，以 CC-BY-4.0 许可发布于 NAKALA。此处为缩小副本；“*原件*”链接从 NAKALA 下载完整扫描件。
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/ebf7g1r7.jpg"><img src="../../img/plans/thumb/ebf7g1r7.jpg" width="220" alt="ebf7g1r7"></a><br><b>第 788A 号 · ebf7g1r7</b><br>Prasat Prei 525 - Bibliothèque : face E (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.ebf7g1r7/d7f4f805dccc8aa51d25a5e4652477fb38e8a3a4">原件</a> · <a href="https://nakala.fr/10.34847/nkl.ebf7g1r7">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/e87426ww.jpg"><img src="../../img/plans/thumb/e87426ww.jpg" width="220" alt="e87426ww"></a><br><b>第 788 号 · 1/25 · e87426ww</b><br>Prasat Prei 525 - Bibliothèque : face N (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.e87426ww/3bdc8910af9d93084cdb85dfd31e0ed16b97c999">原件</a> · <a href="https://nakala.fr/10.34847/nkl.e87426ww">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/b3f13230.jpg"><img src="../../img/plans/thumb/b3f13230.jpg" width="220" alt="b3f13230"></a><br><b>第 786 号 · 1/25 · b3f13230</b><br>Prasat Prei 525 - tour sanctuaire central: coupe NS vue vers O (Coupe).<br><a href="https://api.nakala.fr/data/10.34847/nkl.b3f13230/b84cc3653a7345c1423af06233bcddd09925c244">原件</a> · <a href="https://nakala.fr/10.34847/nkl.b3f13230">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/4d5fzf0x.jpg"><img src="../../img/plans/thumb/4d5fzf0x.jpg" width="220" alt="4d5fzf0x"></a><br><b>第 789 号 · 1/25 · 4d5fzf0x</b><br>Prasat Prei 525 - tour sanctuaire centrale: face E (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.4d5fzf0x/83cdcd2bb0f78168947bea6594c5f8ad0f544619">原件</a> · <a href="https://nakala.fr/10.34847/nkl.4d5fzf0x">记录</a></td></tr>
+</table>

@@ -1,0 +1,9 @@
+# Vat Nokor
+
+[图书馆](../../zh/README.md)
+
+法国远东学院（EFEO），吴哥保护处（Conservation d'Angkor）档案，以 CC-BY-4.0 许可发布于 NAKALA。此处为缩小副本；“*原件*”链接从 NAKALA 下载完整扫描件。
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/eed37209.jpg"><img src="../../img/plans/thumb/eed37209.jpg" width="220" alt="eed37209"></a><br><b>第 2925 号 · 1/50 · eed37209</b><br>Vat Nokor - 1e enc. tour centrale: face O G I/N: face N et coupe O (Coupe Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.eed37209/9e18cd3ff66b9da82e93aa2ea423769c36f93d19">原件</a> · <a href="https://nakala.fr/10.34847/nkl.eed37209">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/be7b1f6u.jpg"><img src="../../img/plans/thumb/be7b1f6u.jpg" width="220" alt="be7b1f6u"></a><br><b>第 2924 号 · 1/50 · be7b1f6u</b><br>Vat Nokor - 3e enc.: plan d&#x27;ensemble moitié N (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.be7b1f6u/21d4f08a135a913bbca09e24e685cc378de68234">原件</a> · <a href="https://nakala.fr/10.34847/nkl.be7b1f6u">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/fb15e771.jpg"><img src="../../img/plans/thumb/fb15e771.jpg" width="220" alt="fb15e771"></a><br><b>第 2923 号 · 1/50 · fb15e771</b><br>Vat Nokor - 3e enc.: plan d&#x27;ensemble moitié S (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.fb15e771/1e2caa0b8a63168bab8406f5c2a823d8aecaff21">原件</a> · <a href="https://nakala.fr/10.34847/nkl.fb15e771">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/66dcjtg2.jpg"><img src="../../img/plans/thumb/66dcjtg2.jpg" width="220" alt="66dcjtg2"></a><br><b>第 2926 号 · 1/50 · 66dcjtg2</b><br>Vat Nokor - 4e enc. G IV/N (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.66dcjtg2/de335350889f55a7c37e841da988bef0932128be">原件</a> · <a href="https://nakala.fr/10.34847/nkl.66dcjtg2">记录</a></td></tr>
+</table>

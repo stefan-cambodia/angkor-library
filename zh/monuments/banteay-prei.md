@@ -1,0 +1,9 @@
+# Banteay Prei
+
+[图书馆](../../zh/README.md)
+
+法国远东学院（EFEO），吴哥保护处（Conservation d'Angkor）档案，以 CC-BY-4.0 许可发布于 NAKALA。此处为缩小副本；“*原件*”链接从 NAKALA 下载完整扫描件。
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/dd52jk00.jpg"><img src="../../img/plans/thumb/dd52jk00.jpg" width="220" alt="dd52jk00"></a><br><b>第 719D 号 · 1/50 · dd52jk00</b><br>Banteay Prei - 1e enc. gal. N: face N (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.dd52jk00/430e078feaaf7c2bbf20f94e9c1e64901ca7dad6">原件</a> · <a href="https://nakala.fr/10.34847/nkl.dd52jk00">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/c3ddwx56.jpg"><img src="../../img/plans/thumb/c3ddwx56.jpg" width="220" alt="c3ddwx56"></a><br><b>第 719A 号 · 1/50 · c3ddwx56</b><br>Banteay Prei - G II/E: face E (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.c3ddwx56/1b60f4ed484d060ca9c5079bbf9689a6a22e3c1f">原件</a> · <a href="https://nakala.fr/10.34847/nkl.c3ddwx56">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/b27273u3.jpg"><img src="../../img/plans/thumb/b27273u3.jpg" width="220" alt="b27273u3"></a><br><b>第 719B 号 · 1/50 · b27273u3</b><br>Banteay Prei - G III/E: face E (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.b27273u3/2a8066bd768a0992c67c2d7a95696eb93730c2d1">原件</a> · <a href="https://nakala.fr/10.34847/nkl.b27273u3">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/e6ce389r.jpg"><img src="../../img/plans/thumb/e6ce389r.jpg" width="220" alt="e6ce389r"></a><br><b>第 719C 号 · 1/50 · e6ce389r</b><br>Banteay Prei - tour centrale et G I/N et G I/S: face E (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.e6ce389r/f68e4bf4a9821dc93b5631506b8cf170183547c3">原件</a> · <a href="https://nakala.fr/10.34847/nkl.e6ce389r">记录</a></td></tr>
+</table>

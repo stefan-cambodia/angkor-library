@@ -1,0 +1,9 @@
+# Pr. Trapeang Phong
+
+[图书馆](../../zh/README.md)
+
+法国远东学院（EFEO），吴哥保护处（Conservation d'Angkor）档案，以 CC-BY-4.0 许可发布于 NAKALA。此处为缩小副本；“*原件*”链接从 NAKALA 下载完整扫描件。
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/a65ao4fa.jpg"><img src="../../img/plans/thumb/a65ao4fa.jpg" width="220" alt="a65ao4fa"></a><br><b>第 176 号 · 1/2 · a65ao4fa</b><br>Pr. Trapeang Phong - colonnette (Élévation Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.a65ao4fa/ae627f176dedb3529f3cc6dbe526944e24fa0d10">原件</a> · <a href="https://nakala.fr/10.34847/nkl.a65ao4fa">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/e5cc6978.jpg"><img src="../../img/plans/thumb/e5cc6978.jpg" width="220" alt="e5cc6978"></a><br><b>第 1798 号 · 1/20 · e5cc6978</b><br>Pr. Trapeang Phong - fausse porte O: coupe sur linteau (Coupe).<br><a href="https://api.nakala.fr/data/10.34847/nkl.e5cc6978/1e466577c9a9a07f31a6bf5a96368ba1814fd737">原件</a> · <a href="https://nakala.fr/10.34847/nkl.e5cc6978">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/9dffcv3p.jpg"><img src="../../img/plans/thumb/9dffcv3p.jpg" width="220" alt="9dffcv3p"></a><br><b>第 1797 号 · 1/1000 · 9dffcv3p</b><br>Pr. Trapeang Phong - plan d&#x27;ensemble (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.9dffcv3p/5aff04ef374a20d4a05d841d15029e1c2e55b8b9">原件</a> · <a href="https://nakala.fr/10.34847/nkl.9dffcv3p">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/09b1ap60.jpg"><img src="../../img/plans/thumb/09b1ap60.jpg" width="220" alt="09b1ap60"></a><br><b>第 1799 号 · 1/100 · 09b1ap60</b><br>Pr. Trapeang Phong - tours centrales et biblio. SE: pénétration des soubassements et détails (Coupe Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.09b1ap60/4534df6f1f1c7328a5748d8a3289482af5b6e42f">原件</a> · <a href="https://nakala.fr/10.34847/nkl.09b1ap60">记录</a></td></tr>
+</table>

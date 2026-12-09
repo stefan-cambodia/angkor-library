@@ -1,0 +1,9 @@
+# Site inconnu
+
+[图书馆](../../zh/README.md)
+
+法国远东学院（EFEO），吴哥保护处（Conservation d'Angkor）档案，以 CC-BY-4.0 许可发布于 NAKALA。此处为缩小副本；“*原件*”链接从 NAKALA 下载完整扫描件。
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/557ctd7e.jpg"><img src="../../img/plans/thumb/557ctd7e.jpg" width="220" alt="557ctd7e"></a><br><b>第 2675 号 · 1/10 · 557ctd7e</b><br>Site inconnu - Poteau bois (Élévation Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.557ctd7e/a73b75734c6a7b733542f44f3a65215f4326ef63">原件</a> · <a href="https://nakala.fr/10.34847/nkl.557ctd7e">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/8d5a86zh.jpg"><img src="../../img/plans/thumb/8d5a86zh.jpg" width="220" alt="8d5a86zh"></a><br><b>第 2673 号 · 比例尺不详 · 8d5a86zh</b><br>Site inconnu - Relevés divers.<br><a href="https://api.nakala.fr/data/10.34847/nkl.8d5a86zh/c8654e73c0888d83fd2227d983af501771863f47">原件</a> · <a href="https://nakala.fr/10.34847/nkl.8d5a86zh">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/c5db74b8.jpg"><img src="../../img/plans/thumb/c5db74b8.jpg" width="220" alt="c5db74b8"></a><br><b>第 2674 号 · 比例尺不详 · c5db74b8</b><br>Site inconnu - Relevés divers.<br><a href="https://api.nakala.fr/data/10.34847/nkl.c5db74b8/1ece26206782e2f9387e2b5879081cb109acc97d">原件</a> · <a href="https://nakala.fr/10.34847/nkl.c5db74b8">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/f11d7929.jpg"><img src="../../img/plans/thumb/f11d7929.jpg" width="220" alt="f11d7929"></a><br><b>第 2680 号 · 比例尺不详 · f11d7929</b><br>Site inconnu - abine de la Jonc du Chau Athikar de VatSvay Siem Reap.<br><a href="https://api.nakala.fr/data/10.34847/nkl.f11d7929/9ba84fa06218eddfa34f764497c39e3e5be4a075">原件</a> · <a href="https://nakala.fr/10.34847/nkl.f11d7929">记录</a></td></tr>
+</table>

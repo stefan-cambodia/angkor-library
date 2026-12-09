@@ -1,0 +1,9 @@
+# Pr. Phnom Pu
+
+[图书馆](../../zh/README.md)
+
+法国远东学院（EFEO），吴哥保护处（Conservation d'Angkor）档案，以 CC-BY-4.0 许可发布于 NAKALA。此处为缩小副本；“*原件*”链接从 NAKALA 下载完整扫描件。
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/7c547393.jpg"><img src="../../img/plans/thumb/7c547393.jpg" width="220" alt="7c547393"></a><br><b>第 981B 号 · 比例尺不详 · 7c547393</b><br>Pr. Phnom Pu - Vishnu debout vue de dos (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.7c547393/3f44d5bb4bc7f9228fa76cfbe2a5d48cd1c97693">原件</a> · <a href="https://nakala.fr/10.34847/nkl.7c547393">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/499f7160.jpg"><img src="../../img/plans/thumb/499f7160.jpg" width="220" alt="499f7160"></a><br><b>第 981 号 · 比例尺不详 · 499f7160</b><br>Pr. Phnom Pu - Vishnu debout vue de face (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.499f7160/2eb15e42f19bf95018347b88d73f8789b5c0b66a">原件</a> · <a href="https://nakala.fr/10.34847/nkl.499f7160">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/cde979to.jpg"><img src="../../img/plans/thumb/cde979to.jpg" width="220" alt="cde979to"></a><br><b>第 228 号 · 比例尺不详 · cde979to</b><br>Pr. Phnom Pu - Vishnu debout vue de dos (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.cde979to/a5f04cb246d89aa11b7db20f4beae9fe3734a3ad">原件</a> · <a href="https://nakala.fr/10.34847/nkl.cde979to">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/e54bct7o.jpg"><img src="../../img/plans/thumb/e54bct7o.jpg" width="220" alt="e54bct7o"></a><br><b>第 229 号 · 比例尺不详 · e54bct7o</b><br>Pr. Phnom Pu - Vishnu debout vue de face (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.e54bct7o/af37fc6efe6ff320bb19ece435185d9fce36fba2">原件</a> · <a href="https://nakala.fr/10.34847/nkl.e54bct7o">记录</a></td></tr>
+</table>

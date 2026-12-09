@@ -1,0 +1,9 @@
+# Neak Ta Noray
+
+[图书馆](../../zh/README.md)
+
+法国远东学院（EFEO），吴哥保护处（Conservation d'Angkor）档案，以 CC-BY-4.0 许可发布于 NAKALA。此处为缩小副本；“*原件*”链接从 NAKALA 下载完整扫描件。
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/aba0ce3h.jpg"><img src="../../img/plans/thumb/aba0ce3h.jpg" width="220" alt="aba0ce3h"></a><br><b>第 983 号 · 比例尺不详 · aba0ce3h</b><br>Neak Ta Noray - corps masculin vue de dos (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.aba0ce3h/3f06bfb0470c040d2d723e61a174bb1c4352b064">原件</a> · <a href="https://nakala.fr/10.34847/nkl.aba0ce3h">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/defeni2b.jpg"><img src="../../img/plans/thumb/defeni2b.jpg" width="220" alt="defeni2b"></a><br><b>第 989 号 · 比例尺不详 · defeni2b</b><br>Neak Ta Noray - corps masculin vue de dos (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.defeni2b/f6aa7e5f0965a7cd143e799438c65e1c987a27b6">原件</a> · <a href="https://nakala.fr/10.34847/nkl.defeni2b">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/e82cv4qx.jpg"><img src="../../img/plans/thumb/e82cv4qx.jpg" width="220" alt="e82cv4qx"></a><br><b>第 230 号 · 比例尺不详 · e82cv4qx</b><br>Neak Ta Noray - corps masculin (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.e82cv4qx/4d8c8a3b5a2aac84262328eab1804d62deb99744">原件</a> · <a href="https://nakala.fr/10.34847/nkl.e82cv4qx">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/a7fc777h.jpg"><img src="../../img/plans/thumb/a7fc777h.jpg" width="220" alt="a7fc777h"></a><br><b>第 234A 号 · 比例尺不详 · a7fc777h</b><br>Neak Ta Noray - corps masculin vue de dos (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.a7fc777h/25ae25f2b6d34a77d32090142fdf3844f838d604">原件</a> · <a href="https://nakala.fr/10.34847/nkl.a7fc777h">记录</a></td></tr>
+</table>

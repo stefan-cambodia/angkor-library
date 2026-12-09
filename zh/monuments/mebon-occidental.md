@@ -1,0 +1,9 @@
+# Mebon Occidental
+
+[图书馆](../../zh/README.md)
+
+法国远东学院（EFEO），吴哥保护处（Conservation d'Angkor）档案，以 CC-BY-4.0 许可发布于 NAKALA。此处为缩小副本；“*原件*”链接从 NAKALA 下载完整扫描件。
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/ac97msdu.jpg"><img src="../../img/plans/thumb/ac97msdu.jpg" width="220" alt="ac97msdu"></a><br><b>第 1832 号 · 1/50 · ac97msdu</b><br>Mebon Occidental - plateforme centrale (Coupe Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.ac97msdu/db37b5682a0e95bbe8f943ec47d35878d364aeab">原件</a> · <a href="https://nakala.fr/10.34847/nkl.ac97msdu">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/b1fcnx3h.jpg"><img src="../../img/plans/thumb/b1fcnx3h.jpg" width="220" alt="b1fcnx3h"></a><br><b>第 1834 号 · 1/20 · b1fcnx3h</b><br>Mebon Occidental - restitution tour centrale: face E (Élévation Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.b1fcnx3h/185edaa030b1b71ccc98fa23fd708e7ee2390ce7">原件</a> · <a href="https://nakala.fr/10.34847/nkl.b1fcnx3h">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/1888jb40.jpg"><img src="../../img/plans/thumb/1888jb40.jpg" width="220" alt="1888jb40"></a><br><b>第 2097 号 · 1/50 · 1888jb40</b><br>Mebon Occidental - terre plein central et puits (Coupe Plan). Bakong - pyramide (Coupe Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.1888jb40/e4b44a3b2937add0db00ca5f4782625978d37a84">原件</a> · <a href="https://nakala.fr/10.34847/nkl.1888jb40">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/c23c1gb6.jpg"><img src="../../img/plans/thumb/c23c1gb6.jpg" width="220" alt="c23c1gb6"></a><br><b>第 864 号 · 1/50 · c23c1gb6</b><br>Mebon Occidental - terre-plein central et puits (Coupe Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.c23c1gb6/9bd444d17bd5cec3ce7e50ee9577b98b0fe6533e">原件</a> · <a href="https://nakala.fr/10.34847/nkl.c23c1gb6">记录</a></td></tr>
+</table>

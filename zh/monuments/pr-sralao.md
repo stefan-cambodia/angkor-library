@@ -1,0 +1,9 @@
+# Pr. Sralao
+
+[图书馆](../../zh/README.md)
+
+法国远东学院（EFEO），吴哥保护处（Conservation d'Angkor）档案，以 CC-BY-4.0 许可发布于 NAKALA。此处为缩小副本；“*原件*”链接从 NAKALA 下载完整扫描件。
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/24607o42.jpg"><img src="../../img/plans/thumb/24607o42.jpg" width="220" alt="24607o42"></a><br><b>第 3237 号 · 1/20 · 24607o42</b><br>Pr. Sralao - Porche avant et avant-corps centraux (Coupe).<br><a href="https://api.nakala.fr/data/10.34847/nkl.24607o42/52f79ccbd9318d46ff89484f853a775a50ef982f">原件</a> · <a href="https://nakala.fr/10.34847/nkl.24607o42">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/aff5b99a.jpg"><img src="../../img/plans/thumb/aff5b99a.jpg" width="220" alt="aff5b99a"></a><br><b>第 3238 号 · 1/50 · aff5b99a</b><br>Pr. Sralao - Porche et avant-corps centraux (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.aff5b99a/fe7ee2504e2ad4c499ea6e8984e74af93c771323">原件</a> · <a href="https://nakala.fr/10.34847/nkl.aff5b99a">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/b9f1r9jy.jpg"><img src="../../img/plans/thumb/b9f1r9jy.jpg" width="220" alt="b9f1r9jy"></a><br><b>第 3278 号 · 1/50 · b9f1r9jy</b><br>Pr. Sralao - Tour centrale avant-corps et porche (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.b9f1r9jy/199ded3f56be03f7bf99b76b0f2e1c9c1fb4cd06">原件</a> · <a href="https://nakala.fr/10.34847/nkl.b9f1r9jy">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/fde1vs54.jpg"><img src="../../img/plans/thumb/fde1vs54.jpg" width="220" alt="fde1vs54"></a><br><b>第 171 号 · 1/2 · fde1vs54</b><br>Pr. Sralao - colonnette (Élévation Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.fde1vs54/8dc38c5b035a47c7c66311f3c4c620ceef215076">原件</a> · <a href="https://nakala.fr/10.34847/nkl.fde1vs54">记录</a></td></tr>
+</table>

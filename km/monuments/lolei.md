@@ -1,0 +1,9 @@
+# Lolei
+
+[បណ្ណាល័យ](../../km/README.md)
+
+សាលាបារាំងចុងបូព៌ា (EFEO) បណ្តុំឯកសាររបស់ Conservation d'Angkor ផ្សាយនៅលើ NAKALA ក្រោមអាជ្ញាប័ណ្ណ CC-BY-4.0។ នេះជាច្បាប់ចម្លងបង្រួម។ តំណ *ច្បាប់ដើម* ទាញយករូបស្កេនពេញលេញពី NAKALA។
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/f5452h6x.jpg"><img src="../../img/plans/thumb/f5452h6x.jpg" width="220" alt="f5452h6x"></a><br><b>លេខ 1810 · 1/100 · f5452h6x</b><br>Lolei - G I/O et ter. centrale (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.f5452h6x/3e9878c29279802c5ca4e7d72092465683bf0647">ច្បាប់ដើម</a> · <a href="https://nakala.fr/10.34847/nkl.f5452h6x">កំណត់ត្រា</a></td><td valign="top" width="25%"><a href="../../img/plans/view/9222ed2a.jpg"><img src="../../img/plans/thumb/9222ed2a.jpg" width="220" alt="9222ed2a"></a><br><b>លេខ 1808 · 1/100 · 9222ed2a</b><br>Lolei - Terrasse centrale et G I/E (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.9222ed2a/e78e7fdd3a1db783bbd64062d9da17da1649c370">ច្បាប់ដើម</a> · <a href="https://nakala.fr/10.34847/nkl.9222ed2a">កំណត់ត្រា</a></td><td valign="top" width="25%"><a href="../../img/plans/view/388f731r.jpg"><img src="../../img/plans/thumb/388f731r.jpg" width="220" alt="388f731r"></a><br><b>លេខ 1809 · 1/50 · 388f731r</b><br>Lolei - plateforme supportant la stèle (Coupe Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.388f731r/c07ec9024a34f45b3873cd3fe4d949843fdf0bb1">ច្បាប់ដើម</a> · <a href="https://nakala.fr/10.34847/nkl.388f731r">កំណត់ត្រា</a></td><td valign="top" width="25%"><a href="../../img/plans/view/a939akw4.jpg"><img src="../../img/plans/thumb/a939akw4.jpg" width="220" alt="a939akw4"></a><br><b>លេខ 1807 · 1/100 · a939akw4</b><br>Lolei - tour N: vestiges dans l&#x27;axe (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.a939akw4/c31364f9d697665d69870e0bd3786a5564b79570">ច្បាប់ដើម</a> · <a href="https://nakala.fr/10.34847/nkl.a939akw4">កំណត់ត្រា</a></td></tr>
+</table>

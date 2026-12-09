@@ -1,0 +1,9 @@
+# Lolei
+
+[图书馆](../../zh/README.md)
+
+法国远东学院（EFEO），吴哥保护处（Conservation d'Angkor）档案，以 CC-BY-4.0 许可发布于 NAKALA。此处为缩小副本；“*原件*”链接从 NAKALA 下载完整扫描件。
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/f5452h6x.jpg"><img src="../../img/plans/thumb/f5452h6x.jpg" width="220" alt="f5452h6x"></a><br><b>第 1810 号 · 1/100 · f5452h6x</b><br>Lolei - G I/O et ter. centrale (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.f5452h6x/3e9878c29279802c5ca4e7d72092465683bf0647">原件</a> · <a href="https://nakala.fr/10.34847/nkl.f5452h6x">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/9222ed2a.jpg"><img src="../../img/plans/thumb/9222ed2a.jpg" width="220" alt="9222ed2a"></a><br><b>第 1808 号 · 1/100 · 9222ed2a</b><br>Lolei - Terrasse centrale et G I/E (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.9222ed2a/e78e7fdd3a1db783bbd64062d9da17da1649c370">原件</a> · <a href="https://nakala.fr/10.34847/nkl.9222ed2a">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/388f731r.jpg"><img src="../../img/plans/thumb/388f731r.jpg" width="220" alt="388f731r"></a><br><b>第 1809 号 · 1/50 · 388f731r</b><br>Lolei - plateforme supportant la stèle (Coupe Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.388f731r/c07ec9024a34f45b3873cd3fe4d949843fdf0bb1">原件</a> · <a href="https://nakala.fr/10.34847/nkl.388f731r">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/a939akw4.jpg"><img src="../../img/plans/thumb/a939akw4.jpg" width="220" alt="a939akw4"></a><br><b>第 1807 号 · 1/100 · a939akw4</b><br>Lolei - tour N: vestiges dans l&#x27;axe (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.a939akw4/c31364f9d697665d69870e0bd3786a5564b79570">原件</a> · <a href="https://nakala.fr/10.34847/nkl.a939akw4">记录</a></td></tr>
+</table>

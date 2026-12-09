@@ -1,0 +1,9 @@
+# Cambodge
+
+[图书馆](../../zh/README.md)
+
+法国远东学院（EFEO），吴哥保护处（Conservation d'Angkor）档案，以 CC-BY-4.0 许可发布于 NAKALA。此处为缩小副本；“*原件*”链接从 NAKALA 下载完整扫描件。
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/72c6o110.jpg"><img src="../../img/plans/thumb/72c6o110.jpg" width="220" alt="72c6o110"></a><br><b>第 3205 号 · 比例尺不详 · 72c6o110</b><br>Cambodge - Carte archéologique (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.72c6o110/46a61b54bab066d6bc0a4ae1ee6beadd3f3baf68">原件</a> · <a href="https://nakala.fr/10.34847/nkl.72c6o110">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/32ec2yc9.jpg"><img src="../../img/plans/thumb/32ec2yc9.jpg" width="220" alt="32ec2yc9"></a><br><b>第 3286 号 · 1/750000 · 32ec2yc9</b><br>Cambodge - Carte des monuments du Cambodge par LL (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.32ec2yc9/b97f17cc08953205db4b4d1417b497d08632964f">原件</a> · <a href="https://nakala.fr/10.34847/nkl.32ec2yc9">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/5ac4l4pt.jpg"><img src="../../img/plans/thumb/5ac4l4pt.jpg" width="220" alt="5ac4l4pt"></a><br><b>第 2717 号 · 1/1000000 · 5ac4l4pt</b><br>Cambodge - plan (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.5ac4l4pt/5dc6e510c9b2799bcc5eb60bc283bfe915d4207e">原件</a> · <a href="https://nakala.fr/10.34847/nkl.5ac4l4pt">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/67637aar.jpg"><img src="../../img/plans/thumb/67637aar.jpg" width="220" alt="67637aar"></a><br><b>第 871 号 · 1/1000000 · 67637aar</b><br>Cambodge - zone O: carte géomorphologique (J.Gubler) (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.67637aar/8e26298d0422e72fb284f8305861bf14cd01a265">原件</a> · <a href="https://nakala.fr/10.34847/nkl.67637aar">记录</a></td></tr>
+</table>

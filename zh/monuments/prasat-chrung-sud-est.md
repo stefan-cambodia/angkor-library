@@ -1,0 +1,9 @@
+# Prasat Chrung Sud Est
+
+[图书馆](../../zh/README.md)
+
+法国远东学院（EFEO），吴哥保护处（Conservation d'Angkor）档案，以 CC-BY-4.0 许可发布于 NAKALA。此处为缩小副本；“*原件*”链接从 NAKALA 下载完整扫描件。
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/984fgi34.jpg"><img src="../../img/plans/thumb/984fgi34.jpg" width="220" alt="984fgi34"></a><br><b>第 711 号 · 1/50 · 984fgi34</b><br>Prasat Chrung Sud Est - G I/O: face O (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.984fgi34/ff387500fe31f0be20661523c299066871877f1e">原件</a> · <a href="https://nakala.fr/10.34847/nkl.984fgi34">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/4da58x4f.jpg"><img src="../../img/plans/thumb/4da58x4f.jpg" width="220" alt="4da58x4f"></a><br><b>第 713 号 · 1/50 · 4da58x4f</b><br>Prasat Chrung Sud Est - coupe EO (Coupe).<br><a href="https://api.nakala.fr/data/10.34847/nkl.4da58x4f/4ee6b91b4cdf597e5d2d8704d5a38dce3d912af8">原件</a> · <a href="https://nakala.fr/10.34847/nkl.4da58x4f">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/fa6eu32q.jpg"><img src="../../img/plans/thumb/fa6eu32q.jpg" width="220" alt="fa6eu32q"></a><br><b>第 710 号 · 1/50 · fa6eu32q</b><br>Prasat Chrung Sud Est - coupe NS (Coupe).<br><a href="https://api.nakala.fr/data/10.34847/nkl.fa6eu32q/061c39a2d6c2d397a19967cdaa1f13914f4f59fd">原件</a> · <a href="https://nakala.fr/10.34847/nkl.fa6eu32q">记录</a></td><td valign="top" width="25%"><a href="../../img/plans/view/bc5dfa46.jpg"><img src="../../img/plans/thumb/bc5dfa46.jpg" width="220" alt="bc5dfa46"></a><br><b>第 712 号 · 1/50 · bc5dfa46</b><br>Prasat Chrung Sud Est - face N (Élévation).<br><a href="https://api.nakala.fr/data/10.34847/nkl.bc5dfa46/99496caf750e8feed59f88dbbcc671e59f9380e5">原件</a> · <a href="https://nakala.fr/10.34847/nkl.bc5dfa46">记录</a></td></tr>
+</table>

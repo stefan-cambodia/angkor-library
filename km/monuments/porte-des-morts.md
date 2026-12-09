@@ -1,0 +1,9 @@
+# Porte des Morts
+
+[បណ្ណាល័យ](../../km/README.md)
+
+សាលាបារាំងចុងបូព៌ា (EFEO) បណ្តុំឯកសាររបស់ Conservation d'Angkor ផ្សាយនៅលើ NAKALA ក្រោមអាជ្ញាប័ណ្ណ CC-BY-4.0។ នេះជាច្បាប់ចម្លងបង្រួម។ តំណ *ច្បាប់ដើម* ទាញយករូបស្កេនពេញលេញពី NAKALA។
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/plans/view/4f8eodz3.jpg"><img src="../../img/plans/thumb/4f8eodz3.jpg" width="220" alt="4f8eodz3"></a><br><b>លេខ 2085 · 1/200 · 4f8eodz3</b><br>Porte des Morts - fouilles VG (03-04/36) (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.4f8eodz3/b3edc818478368a138938facefdda3c96ea2bede">ច្បាប់ដើម</a> · <a href="https://nakala.fr/10.34847/nkl.4f8eodz3">កំណត់ត្រា</a></td><td valign="top" width="25%"><a href="../../img/plans/view/32da122l.jpg"><img src="../../img/plans/thumb/32da122l.jpg" width="220" alt="32da122l"></a><br><b>លេខ 2730A · 1/200 · 32da122l</b><br>Porte des Morts - fouilles VG (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.32da122l/a1be1dda9e82c1f3a3d232694e80be54165854c6">ច្បាប់ដើម</a> · <a href="https://nakala.fr/10.34847/nkl.32da122l">កំណត់ត្រា</a></td><td valign="top" width="25%"><a href="../../img/plans/view/fe12je29.jpg"><img src="../../img/plans/thumb/fe12je29.jpg" width="220" alt="fe12je29"></a><br><b>លេខ 2732 · 1/200 · fe12je29</b><br>Porte des Morts - fouilles VG (Plan).<br><a href="https://api.nakala.fr/data/10.34847/nkl.fe12je29/be62c1a02446df1a5a6056746e5d1ff2bbb7e9e3">ច្បាប់ដើម</a> · <a href="https://nakala.fr/10.34847/nkl.fe12je29">កំណត់ត្រា</a></td><td valign="top" width="25%"><a href="../../img/plans/view/d5d9jw00.jpg"><img src="../../img/plans/thumb/d5d9jw00.jpg" width="220" alt="d5d9jw00"></a><br><b>លេខ 597 · 1/50 · d5d9jw00</b><br>Porte des Morts - perspective (Axonométrie).<br><a href="https://api.nakala.fr/data/10.34847/nkl.d5d9jw00/f8a86934af3f01a0f798d4acc985684d61b1b796">ច្បាប់ដើម</a> · <a href="https://nakala.fr/10.34847/nkl.d5d9jw00">កំណត់ត្រា</a></td></tr>
+</table>
